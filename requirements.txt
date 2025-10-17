@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+openai
+PyGithub
+pydantic
+playwright
+pytest
+google-generativeai

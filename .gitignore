@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+logs/
+venv/
+tmp_repos/
+*.log
+*.tmp
+*.bak
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# OS files (Windows / macOS)
+.DS_Store
+Thumbs.db
