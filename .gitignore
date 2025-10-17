@@ -1,17 +1,78 @@
+# Environment & Virtual Envs
 .env
-__pycache__/
-*.pyc
-logs/
+.venv/
 venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Logs & Temporary Files
+logs/
 tmp_repos/
 *.log
 *.tmp
 *.bak
 
-# VS Code / IDE settings
+# Python Cache / Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+cython_debug/
+
+# IDE & Editor Settings
 .vscode/
 .idea/
+.spyproject
+.ropeproject
 
-# OS files (Windows / macOS)
+# OS Files (Windows / macOS)
 .DS_Store
 Thumbs.db
+
+# Distribution / Packaging
+build/
+dist/
+downloads/
+*.egg-info/
+.eggs/
+MANIFEST
+wheels/
+*.whl
+*.tar.gz
+
+# Jupyter / Testing / Coverage
+.ipynb_checkpoints/
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+.cache/
+htmlcov/
+.coverage.*
+nosetests.xml
+coverage.xml
+
+# Databases / Local Data
+db.sqlite3
+db.sqlite3-journal
+instance/
+
+# Documentation / Output
+docs/_build/
+site/
+
+# Type Checkers / Linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.dmypy.json
+
+# Other Tools
+.pdm-python
+.pdm-build/
+.pixi/
+.pypirc
+.cursorignore
+.cursorindexingignore
